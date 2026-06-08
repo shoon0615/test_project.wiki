@@ -1,5 +1,3 @@
-# Snack CRUD
-
 Snack는 본 프로젝트의 기준 CRUD 도메인입니다.
 
 이 프로젝트의 Query, Form, Search, Auth, State 패턴은 모두 Snack 기능을 기준으로 설명합니다.
