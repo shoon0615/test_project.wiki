@@ -39,4 +39,5 @@
 ## Examples
 
 - [[Snack CRUD]]
+- [[Member CRUD]]
 - [[Board CRUD]]
