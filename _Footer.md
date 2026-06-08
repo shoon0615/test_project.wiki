@@ -34,5 +34,5 @@
 ### Examples
 
 * [[Snack]]
-* [[Board]]
 * [[Member]]
+* [[Board]]
