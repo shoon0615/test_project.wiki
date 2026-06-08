@@ -1,4 +1,4 @@
-# Next.js CRUD Template Wiki
+# Home
 
 실무 기준 CRUD + Auth 프로젝트 문서
 
