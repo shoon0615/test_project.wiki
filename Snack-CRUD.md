@@ -1,5 +1,3 @@
-# Snack CRUD
-
 > 본 프로젝트의 기준 CRUD 예제입니다.
 >
 > Query, Form, Search, Auth 문서에서 설명한 패턴을 실제 기능으로 연결합니다.
