@@ -58,4 +58,5 @@
 ## Example Projects
 
 - [Snack CRUD](./Snack-CRUD)
+- [Member CRUD](./Member-CRUD)
 - [Board CRUD](./Board-CRUD)
