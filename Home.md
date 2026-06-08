@@ -1,111 +1,250 @@
-# Project Wiki
+# 🏠 Project Wiki
 
-## Overview
+> Next.js App Router 기반 CRUD 서비스 프로젝트 문서
 
-본 프로젝트는 Next.js App Router 기반 CRUD 서비스 예제입니다.
+---
 
-단순 CRUD 구현이 아니라 실무에서 자주 사용하는 기술 스택과 아키텍처를 학습하고 정리하는 것을 목표로 합니다.
+# 📖 Overview
+
+본 프로젝트는 단순 CRUD 구현이 아닌, 실무에서 자주 사용하는 프론트엔드 및 백엔드 기술 스택을 학습하고 정리하기 위한 프로젝트입니다.
 
 주요 목표
 
-- Next.js App Router
-- React Query
-- RHF + Zod
-- Auth.js
-- Prisma
-- NestJS
-- Spring Boot
-- Docker / DevContainer
-- Playwright
+* Next.js App Router
+* React Query
+* RHF (React Hook Form)
+* Zod Validation
+* Auth.js Authentication
+* Prisma ORM
+* NestJS
+* Spring Boot
+* Docker / DevContainer
+* Playwright
 
 ---
 
-## Architecture
+# 🏗️ Architecture
 
-프로젝트 전체 구조 및 데이터 흐름
+프로젝트 전체 구조 및 요청 흐름
 
-- Request Flow
-- SSR & Hydration
-- Project Structure
-- Layer Architecture
-- ADR
+### 문서
 
----
+* Request Flow
+* SSR & Hydration
+* Project Structure
+* Layer Architecture
+* ADR
 
-## Frontend
+### 목적
 
-UI 및 클라이언트 영역
-
-- Next.js
-- React Query
-- RHF
-- Zod
-- Zustand
-- Search Params
-- Shadcn UI
+* 데이터 흐름 이해
+* 계층 구조 이해
+* 기술 의사결정 기록
 
 ---
 
-## Backend
+# 🖥️ Frontend
 
-API 및 서버 영역
+프론트엔드 기술 문서
 
-### Common
+### Next.js
 
-- API Convention
-- Error Handling
-- Authentication
-- Authorization
-- Validation
+* App Router
+* Routing
+* Server Component
+* Client Component
+* Server Action
+* Route Handler
 
-### Json Server
+### React Query
 
-Mock Server
+* Prefetch
+* Query
+* Mutation
+* Hydration
+* Cache
 
-### Prisma
+### Form
+
+* RHF
+* Zod
+* Validation
+
+### State
+
+* Zustand
+
+### Search Params
+
+* searchParams
+* qs
+* nuqs
+
+### UI
+
+* Shadcn UI
+* Radix UI
+
+---
+
+# 📦 Backend
+
+백엔드 기술 문서
+
+## Common
+
+공통 규칙
+
+* API Convention
+* Error Handling
+* Authentication
+* Authorization
+* Validation
+* Pagination
+
+## Json Server
+
+Mock API
+
+* CRUD
+* Pagination
+* Relations
+* Expand
+
+## Prisma
 
 ORM
 
-### NestJS
+* Schema
+* Migration
+* Seed
+* Transaction
+* Repository Pattern
+
+## NestJS
 
 Node.js Backend
 
-### Spring Boot
+* Controller
+* Service
+* Module
+* Guard
+* Pipe
+* Exception Filter
+
+## Spring Boot
 
 Java Backend
 
----
-
-## Features
-
-도메인별 기능 문서
-
-- Snack
-- Board
-- User
-- Auth
+* Controller
+* Service
+* Repository
+* Security
+* JWT
+* ProblemDetail
+* Multi Module
 
 ---
 
-## Development
+# 📋 Features
 
-개발 환경
+실제 구현 기능
 
-- Docker
-- DevContainer
-- Testing
-- Deployment
+## Snack
+
+* List
+* Detail
+* Create
+* Update
+* Delete
+
+## Board
+
+게시판 기능
+
+## User
+
+사용자 기능
+
+## Auth
+
+* Signin
+* Signup
+* Session
+* Authorization
 
 ---
 
-## Troubleshooting
+# 🛠 Development
 
-실제 개발 과정에서 발생한 문제 및 해결 내역
+개발 환경 및 운영
+
+## Environment
+
+* Node.js
+* Docker
+* DevContainer
+
+## Testing
+
+* Playwright
+* Cypress
+* Vitest
+
+## Deployment
+
+* Docker
+* CI/CD
 
 ---
 
-## ADR
+# 🚨 Troubleshooting
+
+개발 중 발생한 문제 해결 기록
+
+예시
+
+* Hydration Error
+* Radix Select
+* Server Action Not Found
+* Missing Secret
+* Path To Regexp
+* React Query
+* Auth.js
+* Prisma
+
+---
+
+# 📚 ADR
 
 Architecture Decision Record
 
 프로젝트에서 내린 기술적 의사결정 기록
+
+예시
+
+* ADR-001 Why React Query
+* ADR-002 Why RHF + Zod
+* ADR-003 Why Zustand
+* ADR-004 Why App Router
+* ADR-005 Why Auth.js
+* ADR-006 Why Prisma
+* ADR-007 Why Route Handler
+* ADR-008 Why Server Action
+
+---
+
+# 📌 Reading Order
+
+프로젝트를 처음 보는 경우 아래 순서대로 읽는 것을 권장합니다.
+
+1. Architecture
+2. Project Structure
+3. Next.js
+4. React Query
+5. Authentication
+6. Form
+7. Backend
+8. Features
+9. Troubleshooting
+10. ADR
